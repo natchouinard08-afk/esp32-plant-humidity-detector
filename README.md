@@ -1,5 +1,7 @@
 # ESP32 Plant Humidity Detector
 
+![Project photo](C9F48775-4A6D-4970-B9A2-A4C66DE01199-photo-57E6D1CC-15A1-450C-91CC-1589897BA9BB.jpg)
+
 A home electronics project that measures soil humidity to know when my plants need watering, powered by an ESP32 microcontroller.
 
 ## Parts used
@@ -23,4 +25,4 @@ The ESP32 reads the soil humidity sensor and interprets the measurement to indic
 ## About this project
 Built at home to learn electronics and embedded programming by practice. I used AI tools to help me understand the components, test ideas and solve problems during the build. I am a student in electrical engineering technology (automation and control) at Cégep Limoilou, aiming for a career in robotics.
 
-*Photo, wiring diagram and source code coming soon.*
+*Wiring diagram and source code coming soon.*
