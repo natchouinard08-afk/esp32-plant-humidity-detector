@@ -6,23 +6,27 @@ A home electronics project that measures soil humidity to know when my plants ne
 
 ## Parts used
 - ESP32 development board
-- Soil humidity sensor
+- Soil humidity sensor (digital output)
+- LED
 - Breadboard and jumper wires
 
 ## How it works
-The ESP32 reads the soil humidity sensor and interprets the measurement to indicate whether the plant needs water.
+When the soil is dry, the ESP32 blinks an LED and sends a phone notification (via ntfy) saying the plant needs watering. If it is still dry, it reminds me every 6 hours. Once the soil is wet again, the alert resets automatically.
 
 ## Programming
 - Language: C++
 - Environment: Arduino IDE (ESP32 Arduino core)
 
 ## What I learned
-- Reading analog sensor values
-- Interpreting measurements and setting thresholds
+- Reading a digital sensor output
+- Connecting a microcontroller to WiFi and sending HTTP notifications
+- Using timers (millis) for blinking and reminders without blocking the program
 - Applying electronics to a concrete everyday problem
 - Programming a microcontroller in C++
 
 ## About this project
 Built at home to learn electronics and embedded programming by practice. I used AI tools to help me understand the components, test ideas and solve problems during the build. I am a student in electrical engineering technology (automation and control) at Cégep Limoilou, aiming for a career in robotics.
 
-*Wiring diagram and source code coming soon.*
+Source code: [esp32-plant-humidity-detector.ino](esp32-plant-humidity-detector.ino) — WiFi credentials are replaced with placeholders (`wifi name` / `password`); put your own before uploading to the board.
+
+*Wiring diagram coming soon.*
